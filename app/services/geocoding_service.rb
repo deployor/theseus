@@ -1,18 +1,18 @@
 module GeocodingService
-  FIFTEEN_FALLS = { place_id: 339396112,
+  FIFTEEN_FALLS = { place_id: 420700260,
                     licence: "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
                     osm_type: "node",
-                    osm_id: 12202788601,
-                    lat: "44.3805465",
-                    lon: "-73.2270890",
+                    osm_id: 13963244898,
+                    lat: "44.4737225",
+                    lon: "-73.2182863",
                     category: "office",
-                    type: "ngo",
+                    type: "association",
                     place_rank: 30,
-                    importance: 5.165255207136671e-05,
+                    importance: 6.327534905008038e-05,
                     addresstype: "office",
-                    name: "Hack Club HQ",
-                    display_name: "Hack Club HQ, 15, Falls Road, Shelburne Village Historic District, Shelburne, Chittenden County, Vermont, 05482, United States",
-                    boundingbox: ["44.3804965", "44.3805965", "-73.2271390", "-73.2270390"] }
+                    name: "Hack Club",
+                    display_name: "Hack Club, 212, Battery Street, Downtown, Burlington, Chittenden County, Vermont, 05401, United States",
+                    boundingbox: ["44.4736725", "44.4737725", "-73.2183363", "-73.2182363"] }
 
   class << self
     def geocode_address_model(address, exact: false)

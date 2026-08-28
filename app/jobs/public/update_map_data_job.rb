@@ -89,8 +89,8 @@ class Public::UpdateMapDataJob < ApplicationJob
   end
 
   def geocode_origin(return_address)
-    # Special case: anything in Shelburne goes to FIFTEEN_FALLS
-    if return_address.city&.downcase&.include?("shelburne")
+    # Special case: anything in Burlington goes to FIFTEEN_FALLS
+    if return_address.city&.downcase&.include?("burlington")
       return {
                lat: GeocodingService::FIFTEEN_FALLS[:lat].to_f,
                lon: GeocodingService::FIFTEEN_FALLS[:lon].to_f,
